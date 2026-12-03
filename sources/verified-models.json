@@ -2793,13 +2793,15 @@
     "capabilities": {
       "vision": true,
       "reasoning": true,
-      "functionCalling": true
+      "functionCalling": true,
+      "videoInput": true
     },
     "modelType": "chat",
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
@@ -2815,8 +2817,8 @@
     "releaseDate": "2026-11-23",
     "source": {
       "catalog": "Official documentation",
-      "url": "https://zcode.z.ai/en/docs/configuration",
-      "provider": "zai-coding-plan"
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "provider": "zai"
     }
   },
   "zhipuai/glm-5.4": {
@@ -2825,13 +2827,15 @@
     "capabilities": {
       "vision": true,
       "reasoning": true,
-      "functionCalling": true
+      "functionCalling": true,
+      "videoInput": true
     },
     "modelType": "chat",
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
@@ -2847,8 +2851,8 @@
     "releaseDate": "2026-11-23",
     "source": {
       "catalog": "Official documentation",
-      "url": "https://zcode.z.ai/en/docs/configuration",
-      "provider": "zai-coding-plan"
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "provider": "zai"
     },
     "aliasOf": "glm-5.4"
   },
@@ -3193,5 +3197,1077 @@
       "url": "https://openrouter.ai/microsoft/mai-image-2.7-flash",
       "provider": "openrouter"
     }
+  },
+  "ergo-1.0": {
+    "displayName": "Amazon Ergo 1.0",
+    "contextWindow": 1048576,
+    "maxOutput": 131072,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-01",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "provider": "amazon"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    }
+  },
+  "amazon/ergo-1.0": {
+    "displayName": "Amazon Ergo 1.0",
+    "contextWindow": 1048576,
+    "maxOutput": 131072,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-01",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/amazon/ergo-1.0",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://openrouter.ai/amazon/ergo-1.0"
+    }
+  },
+  "amazon-fmr/ergo": {
+    "displayName": "Amazon Ergo 1.0",
+    "contextWindow": 1048576,
+    "maxOutput": 131072,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-01",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "provider": "huggingface"
+    },
+    "aliasOf": "ergo-1.0"
+  },
+  "step-5": {
+    "displayName": "Step 5",
+    "contextWindow": 1000000,
+    "maxOutput": 65536,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-01",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/overview",
+      "provider": "stepfun"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/overview"
+    }
+  },
+  "stepfun/step-5": {
+    "displayName": "Step 5",
+    "contextWindow": 1000000,
+    "maxOutput": 64000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-12-01",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/stepfun/step-5",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://openrouter.ai/stepfun/step-5"
+    }
+  },
+  "z-ai/glm-5.4": {
+    "displayName": "Z.ai: GLM 5.4",
+    "contextWindow": 1048576,
+    "maxOutput": 943718,
+    "capabilities": {
+      "vision": true,
+      "videoInput": true,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "high",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-23",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://openrouter.ai/z-ai/glm-5.4"
+    }
+  },
+  "ling-3.2-air": {
+    "displayName": "Ling 3.2 Air",
+    "contextWindow": 262144,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-25",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "provider": "inclusionai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+    }
+  },
+  "inclusionai/ling-3.2-air": {
+    "displayName": "Ling 3.2 Air",
+    "contextWindow": 262144,
+    "maxOutput": 32768,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-25",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "provider": "openrouter"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-air"
+    }
+  },
+  "flint-v1.1": {
+    "displayName": "Flint 1.1",
+    "contextWindow": 262144,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": false,
+    "releaseDate": "2026-12-02",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "provider": "recursive"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+    }
+  },
+  "recursive/flint-v1.1": {
+    "displayName": "Flint 1.1",
+    "contextWindow": 262144,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": false,
+    "releaseDate": "2026-12-02",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "provider": "recursive"
+    },
+    "aliasOf": "flint-v1.1"
+  },
+  "recursive/flint-v1.1:free": {
+    "displayName": "Recursive: Flint 1.1 (free)",
+    "contextWindow": 262144,
+    "maxOutput": 235929,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": false
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": false,
+    "releaseDate": "2026-12-02",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "provider": "openrouter"
+    },
+    "variantOf": "flint-v1.1",
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free"
+    }
+  },
+  "pplx-embed-v2-context-0.6b": {
+    "displayName": "Perplexity Embed V2 Context 0.6B",
+    "contextWindow": 32000,
+    "dimensions": 1024,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "embedding": true
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-11-20",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v2-context-0.6b",
+      "provider": "perplexity"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v2-context-0.6b"
+    }
+  },
+  "perplexity/pplx-embed-v2-context-0.6b": {
+    "displayName": "Perplexity: Embed V2 Context 0.6B",
+    "contextWindow": 32000,
+    "dimensions": 1024,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "embedding": true
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-11-20",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/perplexity/pplx-embed-v2-context-0.6b",
+      "provider": "openrouter"
+    },
+    "aliasOf": "pplx-embed-v2-context-0.6b"
+  },
+  "pplx-embed-v2-context-9b": {
+    "displayName": "Perplexity Embed V2 Context 9B",
+    "contextWindow": 32000,
+    "dimensions": 2048,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "embedding": true
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-11-20",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v2-context-9b",
+      "provider": "perplexity"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v2-context-9b"
+    }
+  },
+  "perplexity/pplx-embed-v2-context-9b": {
+    "displayName": "Perplexity: Embed V2 Context 9B",
+    "contextWindow": 32000,
+    "dimensions": 2048,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": false,
+      "structuredOutput": false,
+      "embedding": true
+    },
+    "modelType": "embedding",
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "embeddings"
+      ]
+    },
+    "reasoningEfforts": [],
+    "releaseDate": "2026-11-20",
+    "source": {
+      "catalog": "OpenRouter",
+      "url": "https://openrouter.ai/perplexity/pplx-embed-v2-context-9b",
+      "provider": "openrouter"
+    },
+    "aliasOf": "pplx-embed-v2-context-9b"
+  },
+  "hy-mt3-1.8b": {
+    "displayName": "Hy-MT3-1.8B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-1.8B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-1.8B"
+    }
+  },
+  "tencent/hy-mt3-1.8b": {
+    "displayName": "Hy-MT3-1.8B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-1.8B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-1.8B"
+    },
+    "aliasOf": "hy-mt3-1.8b"
+  },
+  "hy-mt3-7b": {
+    "displayName": "Hy-MT3-7B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-7B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-7B"
+    }
+  },
+  "tencent/hy-mt3-7b": {
+    "displayName": "Hy-MT3-7B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-7B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-7B"
+    },
+    "aliasOf": "hy-mt3-7b"
+  },
+  "hy-mt3-30b-a3b": {
+    "displayName": "Hy-MT3-30B-A3B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B"
+    }
+  },
+  "tencent/hy-mt3-30b-a3b": {
+    "displayName": "Hy-MT3-30B-A3B",
+    "contextWindow": 8192,
+    "maxOutput": 4096,
+    "capabilities": {
+      "vision": false,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": false,
+      "reasoning": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "thinkingOff": true,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
+      "provider": "tencent"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B"
+    },
+    "aliasOf": "hy-mt3-30b-a3b"
+  },
+  "gpt-6.2-astra-healthcare": {
+    "displayName": "GPT-6.2 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "openai/gpt-6.2-astra-healthcare": {
+    "displayName": "GPT-6.2 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    },
+    "aliasOf": "gpt-6.2-astra-healthcare"
+  },
+  "gpt-6.2-sol-healthcare": {
+    "displayName": "GPT-6.2 Sol Healthcare",
+    "contextWindow": 500000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "openai/gpt-6.2-sol-healthcare": {
+    "displayName": "GPT-6.2 Sol Healthcare",
+    "contextWindow": 500000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    },
+    "aliasOf": "gpt-6.2-sol-healthcare"
+  },
+  "gpt-6.1-sol-healthcare": {
+    "displayName": "GPT-6.1 Sol Healthcare",
+    "contextWindow": 500000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "openai/gpt-6.1-sol-healthcare": {
+    "displayName": "GPT-6.1 Sol Healthcare",
+    "contextWindow": 500000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    },
+    "aliasOf": "gpt-6.1-sol-healthcare"
+  },
+  "gpt-6-astra-healthcare": {
+    "displayName": "GPT-6 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    }
+  },
+  "openai/gpt-6-astra-healthcare": {
+    "displayName": "GPT-6 Astra Healthcare",
+    "contextWindow": 272000,
+    "maxOutput": 128000,
+    "capabilities": {
+      "vision": true,
+      "videoInput": false,
+      "audioInput": false,
+      "functionCalling": true,
+      "reasoning": true,
+      "structuredOutput": true,
+      "streaming": true,
+      "webSearch": true
+    },
+    "modelType": "chat",
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "reasoningEfforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "thinkingOff": false,
+    "releaseDate": "2026-11-24",
+    "source": {
+      "catalog": "Official documentation",
+      "url": "https://developers.openai.com/api/docs/models",
+      "provider": "openai"
+    },
+    "verification": {
+      "date": "2026-12-03",
+      "url": "https://developers.openai.com/api/docs/models"
+    },
+    "aliasOf": "gpt-6-astra-healthcare"
   }
 }
