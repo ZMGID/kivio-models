@@ -93,11 +93,45 @@ test('published catalog preserves Codex windows and independently priced variant
   for (const id of ['mai-code-2', 'microsoft/mai-code-2']) {
     assert.equal(database[id].pricing, undefined, id)
   }
-  for (const id of ['glm-5.4', 'zhipuai/glm-5.4', 'beatapi/glm-5.4']) {
-    assert.deepEqual(database[id].pricing, { input: 0.56, output: 1.76, cachedInput: 0.104 }, id)
-    assert.equal(database[id].pricingSource.url, 'https://beatapi.io/glm-5-4-api', id)
+  for (const id of ['glm-5.4', 'zhipuai/glm-5.4', 'z-ai/glm-5.4']) {
+    assert.deepEqual(database[id].pricing, { input: 1.4, output: 4.4, cachedInput: 0.26 }, id)
+    assert.equal(database[id].pricingSource.url, 'https://docs.z.ai/guides/overview/pricing', id)
   }
+  assert.deepEqual(database['beatapi/glm-5.4'].pricing, { input: 0.56, output: 1.76, cachedInput: 0.104 })
+  assert.equal(database['beatapi/glm-5.4'].pricingSource.url, 'https://beatapi.io/glm-5-4-api')
   assert.deepEqual(database['aihubmix/coding-glm-5.4'].pricing, { input: 0.12, output: 0.44, cachedInput: 0.03 })
+  assert.deepEqual(database['gemini-4-carbon'].pricing, { input: 4, output: 20, cachedInput: 0.2 })
+  assert.deepEqual(database['google/gemini-4-carbon:batch'].pricing, { input: 2, output: 10, cachedInput: 0.1 })
+  assert.deepEqual(database['tencent/hy4-flash'].pricing, { input: 0.07, output: 0.281, cachedInput: 0.003 })
+  for (const id of ['ergo-1.0', 'amazon/ergo-1.0', 'amazon-fmr/ergo']) {
+    assert.equal(database[id].contextWindow, 1048576, id)
+    assert.equal(database[id].maxOutput, 131072, id)
+    assert.equal(database[id].thinkingOff, false, id)
+    assert.deepEqual(database[id].pricing, { input: 1, output: 3, cachedInput: 0.03 }, id)
+  }
+  assert.equal(database['step-5'].maxOutput, 65536)
+  assert.equal(database['stepfun/step-5'].maxOutput, 64000)
+  for (const id of ['step-5', 'stepfun/step-5']) {
+    assert.equal(database[id].contextWindow, 1000000, id)
+    assert.deepEqual(database[id].reasoningEfforts, ['low', 'medium', 'high', 'xhigh', 'max'], id)
+    assert.deepEqual(database[id].pricing, { input: 1, output: 2.7, cachedInput: 0.1 }, id)
+  }
+  assert.equal(database['ling-3.2-air'].pricing, undefined)
+  assert.deepEqual(database['inclusionai/ling-3.2-air'].pricing, { input: 0.5, output: 1, cachedInput: 0.05 })
+  assert.equal(database['flint-v1.1'].pricing, undefined)
+  assert.deepEqual(database['recursive/flint-v1.1:free'].pricing, { input: 0, output: 0 })
+  assert.equal(database['pplx-embed-v2-context-0.6b'].dimensions, 1024)
+  assert.equal(database['pplx-embed-v2-context-9b'].dimensions, 2048)
+  assert.equal(database['perplexity/pplx-embed-v2-context-9b'].pricing.input, 0.12)
+  assert.equal(database['perplexity/pplx-embed-v2-context-9b'].modalityPricing.image.input, 0.42)
+  assert.equal(database['hy-mt3-7b'].contextWindow, 8192)
+  assert.equal(database['gpt-6.2-astra-healthcare'].contextWindow, codex.models['gpt-6.2-astra'].contextWindow)
+  assert.equal(database['gpt-6.2-sol-healthcare'].contextWindow, codex.models['gpt-6.2-sol'].contextWindow)
+  for (const id of ['claude-sonnet-4.5', 'gemini-2.5-pro', 'gemini-2.5-flash', 'gemini-omni-1.1-flash', 'gpt-image-1.5', 'gpt-image-1-mini', 'chatgpt-image-latest', 'grok-code-fast', 'pixtral-large-latest']) {
+    assert.equal(database[id], undefined, id)
+  }
+  assert.ok(database['glm-5.2'])
+  assert.ok(database['gemini-omni-1.2-flash'])
   assert.equal(database['github-copilot/mai-code-2'].pricingTiers[0].pricing.output, 5)
   assert.equal(database['muse-ember-1.0'].pricingTiers[0].pricing.output, 1.5)
   assert.equal(database['longcat-2.5'].pricing.cachedInput, 0.006)

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-28",
+  "asOf": "2026-12-03",
   "baseline": "Reference prices; OMP snapshot overrides for matched native and OpenRouter routes as requested on 2026-10-31. Other entries retain the existing verified rate cards and fixed CNY conversion. Unknown prices are omitted. Media, schedules, and cache writes remain separate metadata. Verified channel-specific rates apply to the stated routes; earlier prices retain their original sources.",
   "exchangeRate": {
     "date": "2026-10-16",
@@ -18815,21 +18815,11 @@
       "currency": "USD",
       "source": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
       "pricing": {
-        "input": 2,
-        "output": 10,
-        "cachedInput": 0.1
+        "input": 4,
+        "output": 20,
+        "cachedInput": 0.2
       },
-      "condition": "Introductory rates through 2026-11-30. From 2026-12-01: input 4, output 20, implicit cache read 0.2 USD per million tokens. Explicit caching unsupported; client does not switch rates by date.",
-      "tiers": [
-        {
-          "condition": "From 2026-12-01",
-          "pricing": {
-            "input": 4,
-            "output": 20,
-            "cachedInput": 0.2
-          }
-        }
-      ]
+      "condition": "Standard paid tier rates effective 2026-12-01 (introductory rates ended 2026-11-30). Implicit caching 95% discount; explicit caching unsupported."
     },
     "gpt-image-2.6-flare": {
       "currency": "USD",
@@ -18969,12 +18959,13 @@
       "currency": "USD",
       "source": "https://openrouter.ai/tencent/hy4-flash",
       "kind": "catalog",
-      "condition": "OpenRouter price shown with a 50% discount on 2026-11-21.",
+      "routeOnly": true,
       "pricing": {
-        "input": 0.035,
-        "output": 0.1405,
-        "cachedInput": 0.0015
-      }
+        "input": 0.07,
+        "output": 0.281,
+        "cachedInput": 0.003
+      },
+      "condition": "OpenRouter route only; catalog token rates checked 2026-12-03."
     },
     "olala-v1.0-mini-7a1b": {
       "currency": "USD",
@@ -19262,11 +19253,11 @@
       "source": "https://openrouter.ai/google/gemini-4-carbon:batch",
       "kind": "catalog",
       "routeOnly": true,
-      "condition": "OpenRouter route only; listed introductory rates as of 2026-11-28. Google publishes a December 1 price change for its direct API.",
+      "condition": "OpenRouter route only; batch rates checked 2026-12-03 after December 1 standard pricing transition.",
       "pricing": {
-        "input": 1,
-        "output": 5,
-        "cachedInput": 0.05
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1
       }
     },
     "nex-agi/nex-n2.6": {
@@ -19998,17 +19989,13 @@
     },
     "glm-5.4": {
       "currency": "USD",
-      "source": "https://beatapi.io/glm-5-4-api",
-      "kind": "catalog",
+      "source": "https://docs.z.ai/guides/overview/pricing",
       "pricing": {
-        "input": 0.56,
-        "output": 1.76,
-        "cachedInput": 0.104
+        "input": 1.4,
+        "output": 4.4,
+        "cachedInput": 0.26
       },
-      "aliases": [
-        "beatapi/glm-5.4"
-      ],
-      "condition": "GLM-5.4 reference rate from BeatAPI pay-as-you-go. Z.ai Coding Plan is billed by subscription credits."
+      "condition": "Z.ai official international API standard pay-as-you-go rates (cached storage limited-time free). Z.ai Coding Plan is billed by subscription credits."
     },
     "aihubmix/coding-glm-5.4": {
       "currency": "USD",
@@ -20188,6 +20175,167 @@
       "condition": "OpenRouter route only; catalog token rates checked 2026-11-28.",
       "kind": "catalog",
       "routeOnly": true
+    },
+    "beatapi/glm-5.4": {
+      "currency": "USD",
+      "source": "https://beatapi.io/glm-5-4-api",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 0.56,
+        "output": 1.76,
+        "cachedInput": 0.104
+      },
+      "condition": "BeatAPI pay-as-you-go route only."
+    },
+    "ergo-1.0": {
+      "currency": "USD",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
+      "pricing": {
+        "input": 1,
+        "output": 3,
+        "cachedInput": 0.03
+      },
+      "condition": "Amazon Bedrock Global cross-region profile and OpenRouter standard rate (US cross-region profile is 10% higher)."
+    },
+    "step-5": {
+      "currency": "USD",
+      "source": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+      "pricing": {
+        "input": 1,
+        "output": 2.7,
+        "cachedInput": 0.1
+      },
+      "condition": "StepFun official standard token rates; output includes reasoning tokens."
+    },
+    "inclusionai/ling-3.2-air": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 0.5,
+        "output": 1,
+        "cachedInput": 0.05
+      },
+      "condition": "OpenRouter route only; catalog token rates checked 2026-12-03."
+    },
+    "recursive/flint-v1.1:free": {
+      "currency": "USD",
+      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "kind": "catalog",
+      "routeOnly": true,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "condition": "OpenRouter free route only."
+    },
+    "pplx-embed-v2-context-0.6b": {
+      "currency": "USD",
+      "source": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "pricing": {
+        "input": 0.02
+      },
+      "modalityPricing": {
+        "image": {
+          "input": 0.4
+        }
+      },
+      "condition": "Input text embedding tokens; image input tokens stored in modalityPricing."
+    },
+    "pplx-embed-v2-context-9b": {
+      "currency": "USD",
+      "source": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "pricing": {
+        "input": 0.12
+      },
+      "modalityPricing": {
+        "image": {
+          "input": 0.42
+        }
+      },
+      "condition": "Input text embedding tokens; image input tokens stored in modalityPricing."
+    },
+    "gpt-6.2-astra-healthcare": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models",
+      "pricing": {
+        "input": 8,
+        "output": 40,
+        "cachedInput": 0.4
+      },
+      "condition": "OpenAI Responses API healthcare configuration; matches GPT-6.2 Astra standard rates.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 16,
+            "output": 60,
+            "cachedInput": 0.8
+          }
+        }
+      ]
+    },
+    "gpt-6.2-sol-healthcare": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models",
+      "pricing": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1
+      },
+      "condition": "OpenAI Responses API healthcare configuration; matches GPT-6.2 Sol standard rates.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 4,
+            "output": 15,
+            "cachedInput": 0.2
+          }
+        }
+      ]
+    },
+    "gpt-6.1-sol-healthcare": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models",
+      "pricing": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1
+      },
+      "condition": "OpenAI Responses API healthcare configuration; matches GPT-6.1 Sol standard rates.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 4,
+            "output": 15,
+            "cachedInput": 0.2
+          }
+        }
+      ]
+    },
+    "gpt-6-astra-healthcare": {
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models",
+      "pricing": {
+        "input": 10,
+        "output": 50,
+        "cachedInput": 1
+      },
+      "condition": "OpenAI Responses API healthcare configuration; matches GPT-6 Astra standard rates.",
+      "tiers": [
+        {
+          "condition": "More than 272000 input tokens",
+          "pricing": {
+            "input": 20,
+            "output": 75,
+            "cachedInput": 2
+          }
+        }
+      ]
     }
   }
 }
